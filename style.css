@@ -1,0 +1,17 @@
+body {
+  background-color: #f4f6f9;
+}
+
+.card {
+  max-width: 500px;
+  margin: auto;
+  border-radius: 15px;
+}
+
+button {
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
